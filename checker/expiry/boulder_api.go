@@ -20,7 +20,7 @@ type BoulderAPIFetcher struct {
 // serial. So it is specific to Boulder's API, not a generic ACME API client.
 func (baf *BoulderAPIFetcher) FetchNotAfter(ctx context.Context, serial *big.Int) (time.Time, error) {
 	// The baseURL is followed by a hex-encoded serial
-	url, err := url.JoinPath(baf.BaseURL, formatSerial(serial))
+	url, err := url.JoinPath(baf.BaseURL, url.PathEscape(formatSerial(serial)))
 	if err != nil {
 		return time.Time{}, fmt.Errorf("determining boulder URL for serial %s: %w", formatSerial(serial), err)
 	}
