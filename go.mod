@@ -10,7 +10,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.74.4
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.1
 	github.com/caddyserver/certmagic v0.25.6
-	github.com/letsencrypt/boulder v0.20261201.0
+	github.com/letsencrypt/boulder v0.20261207.0
 	github.com/libdns/route53 v1.6.3
 	github.com/mholt/acmez/v3 v3.1.7
 	github.com/stretchr/testify v1.12.1
@@ -42,7 +42,7 @@ require (
 	github.com/libdns/libdns v1.1.1 // indirect
 	github.com/miekg/dns v1.1.73 // indirect
 	github.com/pelletier/go-toml v1.9.5 // indirect
-	github.com/weppos/publicsuffix-go v0.50.4-0.20261018191641-fa5685825dd4 // indirect
+	github.com/weppos/publicsuffix-go v0.50.4 // indirect
 	github.com/zeebo/blake3 v0.2.4 // indirect
 	github.com/zmap/zcrypto v0.0.0-20261120153550-cc58b1c3510f // indirect
 	github.com/zmap/zlint/v3 v3.7.3-rc1 // indirect
