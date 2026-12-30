@@ -12,7 +12,7 @@ require (
 	github.com/caddyserver/certmagic v0.25.6
 	github.com/letsencrypt/boulder v0.20261214.0
 	github.com/libdns/route53 v1.6.3
-	github.com/mholt/acmez/v3 v3.1.7
+	github.com/mholt/acmez/v3 v3.2.0
 	github.com/stretchr/testify v1.12.1
 )
 
